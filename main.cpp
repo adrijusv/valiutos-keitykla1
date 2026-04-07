@@ -8,9 +8,9 @@ int main() {
     double kiekis;
     double rezultatas;
 
-    cout << "1 - Palyginti kursa" << endl;
-    cout << "2 - Pirkti valiuta" << endl;
-    cout << "3 - Parduoti valiuta" << endl;
+    cout << "1 - Palyginti kursus" << endl;
+    cout << "2 - Pirkti valiutas" << endl;
+    cout << "3 - Parduoti valiutas" << endl;
     cout << "Pasirinkimas: ";
     cin >> pasirinkimas;
 
