@@ -19,7 +19,7 @@ int main() {
 
     // patikrinam ar valiuta egzistuoja
     if (valiuta != "GBP" && valiuta != "USD" && valiuta != "INR") {
-        cout << "Tokios valiutos nera." << endl;
+        cout << "Tokios valiutos nera.." << endl;
         return 0;
     }
 
